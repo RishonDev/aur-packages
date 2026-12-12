@@ -24,7 +24,7 @@ source=("kenning-$pkgver.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz"
         https://download.kde.org/stable/plasma/$_plmver/plasma-login-manager-$_plmver.tar.xz{,.sig}
         https://github.com/opencv/opencv_zoo/raw/f12e12798e8314f7c074a6656816c048dcc95b7a/models/face_detection_yunet/face_detection_yunet_2023mar.onnx
         https://github.com/opencv/opencv_zoo/raw/ba91a3b91d00d76e86540d4013f944bd6b514e39/models/face_recognition_sface/face_recognition_sface_2021dec.onnx)
-sha256sums=('4553a65b2bca2251fc8c42081add01c11f494751e22a01fd9b37eea5893b6651'
+sha256sums=('9d4f3908562140c1ff576105bba778e59fd5f78f6cb595513c0b28384bb47b4a'
             '992ccbe561d4128250a0ebb6305688c0a8132829a1e7a86da7fd684249da04b3'
             'SKIP'
             '8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4'
